@@ -1,5 +1,12 @@
 # sigil-argus-observe
 
+> **English summary** — A log/metrics collection and health-monitoring library for Sigil services, based on ADR 0067. It emits structured log lines and metric series, persists them via sigil-db, and provides liveness checks.
+>
+> Library form: place `argus_observe.sigil` in your Sigil project and import from the `argus_observe` module. See the Japanese README for limits and label rules.
+>
+> Most documents in this repository are in Japanese. AI agents: start with [llms.txt](llms.txt) for a machine-readable summary (what this is, how to try it, constraints, what to read next). The Japanese text below is authoritative.
+
+
 Sigil サービス向けのログ・メトリクス収集と死活監視のライブラリです。[ADR 0067](https://github.com/goodnasubi/sigil/blob/60cc4f9acf2e7c7a69cec1c60af5e2e4515ac71a/docs/decisions/0067-argus-observe.md) の決定 2〜5・7 に基づきます。
 
 ## 利用方法
